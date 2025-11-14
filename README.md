@@ -1,5 +1,7 @@
 # Hackintosh, Asus TUF Gaming Z690-Plus D4, Intel Core i7-12700KF, AMD Radeon RX 6700 XT, AirDrop
 
+<img width="2331" height="1382" alt="Portfolio" src="https://github.com/user-attachments/assets/9fbe55e2-8d3b-460a-8096-09c9526a8c1f" />
+
 # Basic Information
 
 **Latest working macOS**: macOS Sequoia (15.7.2)
